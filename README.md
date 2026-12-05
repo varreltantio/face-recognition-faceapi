@@ -41,3 +41,11 @@ This project uses face recognition with the `face-api.js` library to identify fa
 4. **Open the project in a browser:**
 
     Open the index.html file in your browser or navigate to http://localhost:3000 (if the server is running).
+
+
+## Tutorial
+
+Penjelasan langkah demi langkah (Bahasa Indonesia) tersedia di Leravio:
+
+- [Membuat Camera Tracking di Browser dengan Face-API.js](https://leravio.com/blog/membuat-camera-tracking-di-browser-dengan-face-api-js/)
+- [Cara Membuat Deteksi Wajah dengan face-api.js di React.js](https://leravio.com/blog/cara-membuat-deteksi-wajah-dengan-face-api-js-di-react-js/)
